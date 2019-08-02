@@ -1,0 +1,1 @@
+Software as a Service is a CMS that manage Orchard web sites. Use SaaS to create sub web sites. 
